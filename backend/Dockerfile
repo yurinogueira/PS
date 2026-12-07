@@ -5,7 +5,7 @@ COPY go.mod ./
 COPY . .
 RUN go build -o /out/ps ./cmd/api
 
-FROM alpine:3.24
+FROM alpine:3.25
 WORKDIR /app
 RUN adduser -D -g '' appuser
 COPY --from=build /out/ps /app/ps
