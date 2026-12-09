@@ -8,7 +8,7 @@ terraform {
     }
     mongodbatlas = {
       source  = "mongodb/mongodbatlas"
-      version = "~> 2.22.0"
+      version = "~> 2.23.0"
     }
     random = {
       source  = "hashicorp/random"
